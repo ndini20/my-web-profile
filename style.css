@@ -36,7 +36,7 @@ section{
     background-color:beige;
     padding:25px;
     border-radius:8px;
-    box-shadow:0 2px 6px rgba(0,0,0,0.08);
+    box-shadow:0 2px 6px rgba(171, 200, 220, 0.759);
 }
 
 h2{
@@ -55,7 +55,7 @@ section{
 }
 
 h2{
-    color: #1e293b;
+    color: #000000;
     border-bottom:2px solid #7c93b1;
     padding-bottom:8px;
 }
@@ -90,7 +90,7 @@ th{
 }
 
 tr:hover{
-    background-color:#0b0f13;
+    background-color:#9ca9b5;
 }
 
 footer{
@@ -102,7 +102,7 @@ footer{
 }
 
 nav a.active{
-    background-color: #e0e5ed;
+    background-color: #c4cad4;
 }
 
 h3{
