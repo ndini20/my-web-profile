@@ -48,7 +48,7 @@ h2{
 section{
     max-width:800px;
     margin:25px auto;
-    background-color:#989dd3;
+    background-color:#d7d8e7;
     padding:25px;
     border-radius:8px;
     box-shadow:0 2px 6pxrgba(000.08);
@@ -56,7 +56,7 @@ section{
 
 h2{
     color: #1e293b;
-    border-bottom:2px solid #99b5da;
+    border-bottom:2px solid #7c93b1;
     padding-bottom:8px;
 }
 
@@ -79,7 +79,7 @@ table{
 }
 
 th,td{
-    border:1px solid #7997bd;
+    border:1px solid #171b20;
     padding:12px;
     text-align:left;
 }
@@ -102,7 +102,7 @@ footer{
 }
 
 nav a.active{
-    background-color: #3b82f6;
+    background-color: #e0e5ed;
 }
 
 h3{
@@ -117,7 +117,7 @@ ul{
 }
 
 .et-link{
-    color:#2563eb;
+    color:#636d82;
     font-weight:bold;
     text-decoration:none;
 }
